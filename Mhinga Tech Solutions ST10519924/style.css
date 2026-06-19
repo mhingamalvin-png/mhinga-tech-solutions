@@ -7,13 +7,13 @@
 
 /* Optional: Add background to body for better visualization*/
 body {
-    min-width: 100vh;
+    min-width: 100vw;
     background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
-    background-image: url(url(_images/boy.jpg));
-    background-size cover;
+    background-image: url(url('Mhinga Tech Solutions ST10519924/_images/boy.jpg'));
+    background-size: cover;
     display: flex;
     justify-content: center;
-    align-items center;
+    align-items: center;
 }
 
 nav {
